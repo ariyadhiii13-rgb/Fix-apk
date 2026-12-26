@@ -1,0 +1,18 @@
+package com.klipaura.app;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.widget.TextView;
+
+public class MainActivity extends Activity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        TextView content = new TextView(this);
+        content.setText("KlipAura");
+        content.setTextSize(24);
+        content.setPadding(48, 48, 48, 48);
+        setContentView(content);
+    }
+}
